@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Libro Romántico</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Cedarville+Cursive&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Cedarville+Cursive&family=Pacifico&family=Playwrite+AT:ital,wght@0,100..400;1,100..400&family=Playwrite+NZ+Basic:wght@100..400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background"></div>
+    <audio id="miCancion" src="audio/mi_cancion.mp3" preload="auto"></audio>
+
+    <div class="scene">
+        <div class="book" id="book">
+
+            <!-- Lomo dentro del libro -->
+            <div class="spiral"></div>
+
+            <!-- PORTADA -->
+            <div class="page cover" id="cover">
+                <div class="front">
+                    <h1>Nuestra historia de amor</h1>
+                    <p>He creado este fragmento de historias para recordarte lo mucho que te amo...</p>
+                    <div class="img-container">
+                        <img src="img/imagen1.png" alt="Imagen 1">
+                    </div>
+                    <button onclick="nextPage()">Abrir</button>
+                </div>
+                <div class="back">
+                    <div class="back-content">
+                        <p>
+                            Y todo comenzó un 12 de febrero del 2021, una tarde en la que ambos decidimos encontrarnos,
+                            sin imaginar que el destino ya había escrito algo eterno para nosotros.
+                        </p>
+
+                        <p>
+                            Ante mis ojos apareció una diosa más resplandeciente que el mismo sol, con una belleza
+                            que parece no tener final. Sus ojos, profundos y deslumbrantes, verla fijamente es como
+                            ver el universo entero.
+                        </p>
+
+                        <p>
+                            Su sonrisa, viva y contagiosa, ilumina mis días. Tan distraída, tan tierna,
+                            desde aquel entonces no hay día en el que deje de apreciar tu belleza...
+                        </p>
+
+                        <button onclick="prevPage()">Anterior</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HOJA 1 -->
+            <div class="page" id="page1">
+                <div class="front page-content">
+
+                    <div class="img-container">
+                        <img src="img/imagen2.png" alt="Imagen 2">
+                    </div>
+                    <button onclick="nextPage()">Siguiente</button>
+                </div>
+                <div class="back">
+                    <div class="page-text">
+                        <p>
+                            Aquí comenzó uno de los capítulos más hermosos de mi vida.
+                            Cada mirada, cada palabra, cada risa compartida,
+                            fueron construyendo algo que jamás imaginé tan profundo.
+                        </p>
+
+                        <p>
+                            Desde ese instante entendí que no eras una coincidencia,
+                            eras destino… eras hogar.
+                        </p>
+
+                        <button onclick="prevPage()">Anterior</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HOJA 2 -->
+            <div class="page" id="page2">
+
+                <!-- FRENTE -->
+                <div class="front page-content">
+                    <div class="img-container">
+                        <img src="img/imagen3.png" alt="Imagen 3">
+                    </div>
+                    <button onclick="nextPage()">Siguiente</button>
+                </div>
+
+                <!-- REVERSO (Imagen 4) -->
+                <div class="back page-content">
+                    <div class="img-container tall">
+                        <img src="img/imagen4.png" alt="Imagen 4">
+                    </div>
+                    <button onclick="prevPage()">Anterior</button>
+                </div>
+
+            </div>
+
+            <!-- CONTRAPORTADA -->
+            <div class="page back-cover" id="backCover">
+                <div class="front final-page">
+
+                    <p class="final-text">
+                        No quiero solo momentos contigo, quiero muchos más años,
+                        más historias, quiero seguir creciendo a tu lado y seguir
+                        escribiendo capítulos infinitos juntos.
+                    </p>
+
+                    <h2 class="final-title" id="celebrate">Felices 5 años mi amor</h2>
+
+
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
